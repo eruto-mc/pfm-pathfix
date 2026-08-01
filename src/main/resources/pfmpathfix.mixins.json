@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.erutobusiness.pfmpathfix.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "pfmpathfix.refmap.json",
+  "mixins": [
+    "StoneVariantRegistryMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

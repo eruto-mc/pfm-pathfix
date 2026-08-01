@@ -1,0 +1,43 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+issueTrackerURL="https://github.com/erutobusiness"
+
+[[mixins]]
+config="pfmpathfix.mixins.json"
+
+[[mods]]
+modId="pfmpathfix"
+version="1.0.0"
+displayName="PFM Path Fix"
+authors="erutobusiness"
+description='''
+Stops Paladin's Furniture from turning Decorative Paths blocks into broken furniture.
+
+PFM decides what counts as a stone material by matching block names ("diorite", "andesite",
+"granite", ...). Decorative Paths blocks such as diorite_path_14 match by name, but PFM cannot
+resolve their textures, so the generated counters and chairs render as missing-texture purple.
+
+This mod excludes the decorativepaths namespace from that check. Nothing else changes.
+'''
+
+[[dependencies.pfmpathfix]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.pfmpathfix]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.20.2)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.pfmpathfix]]
+    modId="pfm"
+    mandatory=true
+    versionRange="[1.4,2.0)"
+    ordering="NONE"
+    side="BOTH"
